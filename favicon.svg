@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="InkGallery">
+  <rect width="64" height="64" rx="10" fill="#20201e"/>
+  <rect x="14" y="10" width="36" height="44" rx="3" fill="#f7f6f2"/>
+  <path d="M32 20c0 0 11 11.5 11 18a11 11 0 0 1-22 0c0-6.5 11-18 11-18z" fill="#20201e"/>
+</svg>
