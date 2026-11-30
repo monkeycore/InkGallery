@@ -1,15 +1,5 @@
 [
   {
-    "id": "narnia-wardrobe",
-    "en": "Beyond the wardrobe",
-    "es": "Más allá del armario",
-    "category": "fantasy",
-    "collection": "The Chronicles of Narnia / Las crónicas de Narnia",
-    "image": "images/narnia-wardrobe.png",
-    "thumb": "images/narnia-wardrobe-thumb.png",
-    "source": "AI-generated unofficial concept; rights review pending"
-  },
-  {
     "id": "moby-dick-whale",
     "en": "The white whale",
     "es": "La ballena blanca",
@@ -17,37 +7,34 @@
     "collection": "Moby Dick",
     "image": "images/moby-dick-whale.png",
     "thumb": "images/moby-dick-whale-thumb.png",
-    "source": "AI-generated unofficial concept; rights review pending"
+    "source": "AI-generated",
+    "official": false,
+    "publication_status": "selected",
+    "rights_review": "preliminary visual screening only"
   },
   {
     "id": "forgotten-books",
-    "en": "The cemetery of forgotten books",
-    "es": "El Cementerio de los Libros Olvidados",
+    "en": "The hidden library",
+    "es": "La biblioteca oculta",
     "category": "mystery",
-    "collection": "The Shadow of the Wind / La sombra del viento",
     "image": "images/forgotten-books.png",
     "thumb": "images/forgotten-books-thumb.png",
-    "source": "AI-generated unofficial concept; rights review pending"
+    "source": "AI-generated",
+    "official": false,
+    "publication_status": "selected",
+    "rights_review": "preliminary visual screening only"
   },
   {
     "id": "alchemist-pyramids",
     "en": "The shepherd’s journey",
     "es": "El viaje del pastor",
     "category": "literature",
-    "collection": "The Alchemist / El alquimista",
     "image": "images/alchemist-pyramids.png",
     "thumb": "images/alchemist-pyramids-thumb.png",
-    "source": "AI-generated unofficial concept; rights review pending"
-  },
-  {
-    "id": "throne-glass",
-    "en": "The crystal crown",
-    "es": "La corona de cristal",
-    "category": "romantasy",
-    "collection": "Throne of Glass / Trono de Cristal",
-    "image": "images/throne-glass.png",
-    "thumb": "images/throne-glass-thumb.png",
-    "source": "AI-generated unofficial concept; rights review pending"
+    "source": "AI-generated",
+    "official": false,
+    "publication_status": "selected",
+    "rights_review": "preliminary visual screening only"
   },
   {
     "id": "dorian-portrait",
@@ -57,17 +44,10 @@
     "collection": "The Picture of Dorian Gray / El retrato de Dorian Gray",
     "image": "images/dorian-portrait.png",
     "thumb": "images/dorian-portrait-thumb.png",
-    "source": "AI-generated unofficial concept; rights review pending"
-  },
-  {
-    "id": "big-brother",
-    "en": "The watching eye",
-    "es": "El ojo vigilante",
-    "category": "science",
-    "collection": "1984",
-    "image": "images/big-brother.png",
-    "thumb": "images/big-brother-thumb.png",
-    "source": "AI-generated unofficial concept; rights review pending"
+    "source": "AI-generated",
+    "official": false,
+    "publication_status": "selected",
+    "rights_review": "preliminary visual screening only"
   },
   {
     "id": "dracula-castle",
@@ -77,17 +57,10 @@
     "collection": "Dracula / Drácula",
     "image": "images/dracula-castle.png",
     "thumb": "images/dracula-castle-thumb.png",
-    "source": "AI-generated unofficial concept; rights review pending"
-  },
-  {
-    "id": "derry-paper-boat",
-    "en": "The paper boat",
-    "es": "El barco de papel",
-    "category": "horror",
-    "collection": "IT / Eso — Stephen King",
-    "image": "images/derry-paper-boat.png",
-    "thumb": "images/derry-paper-boat-thumb.png",
-    "source": "AI-generated unofficial concept; rights review pending"
+    "source": "AI-generated",
+    "official": false,
+    "publication_status": "selected",
+    "rights_review": "preliminary visual screening only"
   },
   {
     "id": "wonderland-fall",
@@ -97,7 +70,10 @@
     "collection": "Alice in Wonderland / Alicia en el País de las Maravillas",
     "image": "images/wonderland-fall.png",
     "thumb": "images/wonderland-fall-thumb.png",
-    "source": "AI-generated unofficial concept; rights review pending"
+    "source": "AI-generated",
+    "official": false,
+    "publication_status": "selected",
+    "rights_review": "preliminary visual screening only"
   },
   {
     "id": "baker-street",
@@ -107,67 +83,10 @@
     "collection": "Sherlock Holmes",
     "image": "images/baker-street.png",
     "thumb": "images/baker-street-thumb.png",
-    "source": "AI-generated unofficial concept; rights review pending"
-  },
-  {
-    "id": "frankenstein-lab",
-    "en": "The spark of life",
-    "es": "La chispa de la vida",
-    "category": "horror",
-    "collection": "Frankenstein",
-    "image": "images/frankenstein-lab.png",
-    "thumb": "images/frankenstein-lab-thumb.png",
-    "source": "AI-generated unofficial concept; rights review pending"
-  },
-  {
-    "id": "wizard-school",
-    "en": "The midnight express",
-    "es": "El expreso de medianoche",
-    "category": "fantasy",
-    "collection": "Harry Potter",
-    "image": "images/wizard-school.png",
-    "thumb": "images/wizard-school-thumb.png",
-    "source": "AI-generated unofficial concept; rights review pending"
-  },
-  {
-    "id": "little-prince",
-    "en": "A rose among stars",
-    "es": "Una rosa entre estrellas",
-    "category": "literature",
-    "collection": "The Little Prince / El Principito",
-    "image": "images/little-prince.png",
-    "thumb": "images/little-prince-thumb.png",
-    "source": "AI-generated unofficial concept; rights review pending"
-  },
-  {
-    "id": "winter-throne",
-    "en": "The winter throne",
-    "es": "El trono de invierno",
-    "category": "fantasy",
-    "collection": "A Song of Ice and Fire / Juego de Tronos",
-    "image": "images/winter-throne.png",
-    "thumb": "images/winter-throne-thumb.png",
-    "source": "AI-generated unofficial concept; rights review pending"
-  },
-  {
-    "id": "sea-demigod",
-    "en": "Heir of the sea",
-    "es": "Heredero del mar",
-    "category": "fantasy",
-    "collection": "Percy Jackson",
-    "image": "images/sea-demigod.png",
-    "thumb": "images/sea-demigod-thumb.png",
-    "source": "AI-generated unofficial concept; rights review pending"
-  },
-  {
-    "id": "fire-songbird",
-    "en": "Songbird of fire",
-    "es": "Pájaro de fuego",
-    "category": "science",
-    "collection": "The Hunger Games / Los Juegos del Hambre",
-    "image": "images/fire-songbird.png",
-    "thumb": "images/fire-songbird-thumb.png",
-    "source": "AI-generated unofficial concept; rights review pending"
+    "source": "AI-generated",
+    "official": false,
+    "publication_status": "selected",
+    "rights_review": "preliminary visual screening only"
   },
   {
     "id": "pemberley",
@@ -177,57 +96,34 @@
     "collection": "Pride and Prejudice / Orgullo y prejuicio",
     "image": "images/pemberley.png",
     "thumb": "images/pemberley-thumb.png",
-    "source": "AI-generated unofficial concept; rights review pending"
-  },
-  {
-    "id": "desert-giant",
-    "en": "The desert giant",
-    "es": "El gigante del desierto",
-    "category": "science",
-    "collection": "Dune",
-    "image": "images/desert-giant.png",
-    "thumb": "images/desert-giant-thumb.png",
-    "source": "AI-generated unofficial concept; rights review pending"
-  },
-  {
-    "id": "ring-valley",
-    "en": "The ring and the valley",
-    "es": "El anillo y el valle",
-    "category": "fantasy",
-    "collection": "The Lord of the Rings / El Señor de los Anillos",
-    "image": "images/ring-valley.png",
-    "thumb": "images/ring-valley-thumb.png",
-    "source": "AI-generated unofficial concept; rights review pending"
+    "source": "AI-generated",
+    "official": false,
+    "publication_status": "selected",
+    "rights_review": "preliminary visual screening only"
   },
   {
     "id": "midnight-seattle",
     "en": "Midnight in Seattle",
     "es": "Medianoche en Seattle",
     "category": "romance",
-    "collection": "Fifty Shades of Grey / Cincuenta sombras de Grey",
     "image": "images/midnight-seattle.png",
     "thumb": "images/midnight-seattle-thumb.png",
-    "source": "AI-generated unofficial concept; rights review pending"
-  },
-  {
-    "id": "storm-dragon",
-    "en": "Dragon of the storm",
-    "es": "Dragón de la tormenta",
-    "category": "fantasy",
-    "collection": "Fourth Wing / Alas de sangre",
-    "image": "images/storm-dragon.png",
-    "thumb": "images/storm-dragon-thumb.png",
-    "source": "AI-generated unofficial concept; rights review pending"
+    "source": "AI-generated",
+    "official": false,
+    "publication_status": "selected",
+    "rights_review": "preliminary visual screening only"
   },
   {
     "id": "moon-thorns",
-    "en": "Moon and thorns",
+    "en": "Moonlight & thorns",
     "es": "Luna y espinas",
     "category": "romantasy",
-    "collection": "ACOTAR / Una corte de rosas y espinas",
     "image": "images/moon-thorns.png",
     "thumb": "images/moon-thorns-thumb.png",
-    "source": "AI-generated unofficial concept; rights review pending"
+    "source": "AI-generated",
+    "official": false,
+    "publication_status": "selected",
+    "rights_review": "preliminary visual screening only"
   },
   {
     "id": "moon",
@@ -235,7 +131,11 @@
     "es": "Luna silenciosa",
     "category": "nature",
     "image": "images/moon.png",
-    "thumb": "images/moon-thumb.png"
+    "thumb": "images/moon-thumb.png",
+    "source": "Procedural",
+    "official": false,
+    "publication_status": "selected",
+    "rights_review": "preliminary visual screening only"
   },
   {
     "id": "mountain",
@@ -243,7 +143,11 @@
     "es": "Tras la montaña",
     "category": "nature",
     "image": "images/mountain.png",
-    "thumb": "images/mountain-thumb.png"
+    "thumb": "images/mountain-thumb.png",
+    "source": "Procedural",
+    "official": false,
+    "publication_status": "selected",
+    "rights_review": "preliminary visual screening only"
   },
   {
     "id": "orbit",
@@ -251,7 +155,11 @@
     "es": "Estudio orbital",
     "category": "science",
     "image": "images/orbit.png",
-    "thumb": "images/orbit-thumb.png"
+    "thumb": "images/orbit-thumb.png",
+    "source": "Procedural",
+    "official": false,
+    "publication_status": "selected",
+    "rights_review": "preliminary visual screening only"
   },
   {
     "id": "chess",
@@ -259,7 +167,11 @@
     "es": "El caballo",
     "category": "chess",
     "image": "images/chess.png",
-    "thumb": "images/chess-thumb.png"
+    "thumb": "images/chess-thumb.png",
+    "source": "Procedural",
+    "official": false,
+    "publication_status": "selected",
+    "rights_review": "preliminary visual screening only"
   },
   {
     "id": "gate",
@@ -267,7 +179,11 @@
     "es": "La puerta olvidada",
     "category": "fantasy",
     "image": "images/gate.png",
-    "thumb": "images/gate-thumb.png"
+    "thumb": "images/gate-thumb.png",
+    "source": "Procedural",
+    "official": false,
+    "publication_status": "selected",
+    "rights_review": "preliminary visual screening only"
   },
   {
     "id": "waves",
@@ -275,7 +191,11 @@
     "es": "Líneas de marea",
     "category": "minimal",
     "image": "images/waves.png",
-    "thumb": "images/waves-thumb.png"
+    "thumb": "images/waves-thumb.png",
+    "source": "Procedural",
+    "official": false,
+    "publication_status": "selected",
+    "rights_review": "preliminary visual screening only"
   },
   {
     "id": "stars",
@@ -283,7 +203,11 @@
     "es": "Atlas nocturno",
     "category": "science",
     "image": "images/stars.png",
-    "thumb": "images/stars-thumb.png"
+    "thumb": "images/stars-thumb.png",
+    "source": "Procedural",
+    "official": false,
+    "publication_status": "selected",
+    "rights_review": "preliminary visual screening only"
   },
   {
     "id": "sun",
@@ -291,6 +215,10 @@
     "es": "Solsticio",
     "category": "minimal",
     "image": "images/sun.png",
-    "thumb": "images/sun-thumb.png"
+    "thumb": "images/sun-thumb.png",
+    "source": "Procedural",
+    "official": false,
+    "publication_status": "selected",
+    "rights_review": "preliminary visual screening only"
   }
 ]
