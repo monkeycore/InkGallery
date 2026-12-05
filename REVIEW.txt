@@ -1,1 +1,7 @@
-Private preview v0.5: 18 wallpapers - 10 AI-generated unofficial literary concepts and 8 procedural samples. The 13 franchise-specific images flagged in the previous review were removed from the catalog, from the repository and from its history. Rights review of the remaining items is still required before public distribution; catalog entries record preliminary visual screening only, which is not legal clearance. No publisher endorsement or license is claimed.
+Private preview v0.7: 33 wallpapers - 25 AI-generated unofficial literary concepts and 8 procedural samples.
+
+The 13 franchise-specific images flagged in the v0.5 review were removed from the catalog, from the repository and from its history.
+
+The 15 entries added in v0.7 record a rights basis in the catalog, naming the original author and death year where one applies; all of them derive from works whose authors died well over 80 years ago. H.G. Wells illustrations were withheld pending review of his status in Spain (died 1946). The 18 earlier entries carry no rights_basis field and have not been reassessed; they include allusive pieces and at least one work whose author is still living.
+
+Rights review of those earlier items is still required before public distribution. Catalog entries record preliminary visual screening only, which is not legal clearance. No publisher endorsement or license is claimed.
