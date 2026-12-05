@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://inkgallery.art/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://inkgallery.art/about.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://inkgallery.art/ai-policy.html</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://inkgallery.art/copyright.html</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://inkgallery.art/terms.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://inkgallery.art/privacy.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://inkgallery.art/legal.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://inkgallery.pages.dev/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://inkgallery.pages.dev/about.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://inkgallery.pages.dev/ai-policy.html</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://inkgallery.pages.dev/copyright.html</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://inkgallery.pages.dev/terms.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://inkgallery.pages.dev/privacy.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://inkgallery.pages.dev/legal.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
 </urlset>

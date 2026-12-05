@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://inkgallery.art/sitemap.xml
+Sitemap: https://inkgallery.pages.dev/sitemap.xml
