@@ -19,7 +19,8 @@ in a browser and it works.
 |---|---|
 | `index.html` | The whole app: gallery, filters, i18n and the converter, in ~15 KB of inline HTML/CSS/JS |
 | `catalog.json` · `catalog.js` · `catalog.tsv` | The wallpaper catalog, in three formats |
-| `images/` | Wallpapers at full size plus thumbnails |
+| `images/` | Wallpapers at full size, plus thumbnails in PNG, WebP and AVIF |
+| `tools/thumbs.py` | Regenerates the WebP and AVIF thumbnails from the catalog |
 | `about` · `legal` · `privacy` · `terms` · `copyright` · `ai-policy` `.html` | Bilingual information pages |
 | `_headers` | Security headers for Cloudflare Pages |
 | `404.html` · `robots.txt` · `sitemap.xml` · `favicon.svg` · `og-cover.png` | Site plumbing |
@@ -29,6 +30,13 @@ in a browser and it works.
 
 **The gallery** renders from `INK_CATALOG` in `catalog.js`, filtered by category
 and a text search across both languages.
+
+Each tile is a `<picture>` that offers AVIF, then WebP, then the PNG named in
+the catalog — about 650 KB of thumbnails for a modern browser instead of 1.8 MB,
+while the old browsers built into e-readers still get the PNG. The AVIF and WebP
+files are derived from the full-size image and deliberately **not** listed in the
+catalog, so that a content package shipping regenerated catalogs cannot drop
+them. If one is missing the tile falls back to its PNG on error.
 
 **Downloads are generated in your browser.** Picking a device from the dropdown
 sets the output size; pressing *Download* loads the full-size PNG, scales it to
@@ -66,6 +74,10 @@ persisted; there is no storage of any kind.
   "rights_review": "preliminary visual screening only"
 }
 ```
+
+4. Run `python3 tools/thumbs.py` to generate the WebP and AVIF thumbnails.
+   Skipping this does not break the page, but every new tile then loads its
+   full PNG.
 
 Categories: `literature`, `horror`, `mystery`, `nature`, `science`, `chess`,
 `fantasy`, `romance`, `romantasy`, `minimal`. `collection` is optional and
